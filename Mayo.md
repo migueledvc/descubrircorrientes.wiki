@@ -1,16 +1,3 @@
----
-created: 2024-02-17T16:52:14 (UTC -03:00)
-tags: [historia,geografia,historia argentina]
-source: http://descubrircorrientes.com.ar/2012/index.php/911-efemerides-correntinas/meses-del-ano/mayo
-author: 
----
-
-# descubrircorrientes.com.ar
-
-> ## Excerpt
-> 1 de Mayo
-
----
 ## Mayo
 
 Category: [Mayo](http://descubrircorrientes.com.ar/2012/index.php/911-efemerides-correntinas/meses-del-ano/mayo)
