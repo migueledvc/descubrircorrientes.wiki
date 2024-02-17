@@ -1,7 +1,7 @@
 Welcome to the descubrircorrientes wiki!
 
 # Efemérides correntinas
-## [Enero](docs/Enero.md)
+## [Enero](docs/Enero)
 ## Febrero
 ## Marzo
 ## Abril
