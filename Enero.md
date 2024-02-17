@@ -16,7 +16,7 @@
 # 4 de Enero
 1831: Es suscripto, en Santa Fe, el Pacto del Litoral, participando en el mismo Buenos Aires, Entre Ríos y Santa Fe. Se adhiere, de inmediato, Corrientes. Las bases de la alianza eran de apoyo defensivo y ofensivo, luchar por la forma federal de gobierno y por la libertad de industria y comercio.
 
-# 1846: Llegan a Corrientes las primeras tropas paraguayas comandadas por Francisco Solano López las que, en virtud de un Acuerdo firmado entre su país y Corrientes, contribuirán a combatir a Rosas
+1846: Llegan a Corrientes las primeras tropas paraguayas comandadas por Francisco Solano López las que, en virtud de un Acuerdo firmado entre su país y Corrientes, contribuirán a combatir a Rosas
 
 # 5 de Enero
 1604: El teniente de gobernador de Corrientes, Antonio González de Dorrego, hace públicas las Instrucciones del Gobierno del Río de la Plata, ejercido por Hernandarias, relativas a la conducta de los encomenderos para con los indios, la que debía de ser generosa y cristiana.
