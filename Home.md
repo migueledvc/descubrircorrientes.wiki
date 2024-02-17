@@ -1,6 +1,6 @@
 Welcome to the descubrircorrientes wiki!
 
-# [Efemerides correntinas](Efemerides_correntinas)
+# [Efemerides correntinas](Efemerides)
 
 # Efemérides nacionales
 
