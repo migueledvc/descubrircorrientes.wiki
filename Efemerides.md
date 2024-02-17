@@ -1,4 +1,4 @@
-# [Enero](Enero)
+# [[Enero]]
 # [[Febrero]]
 # [[Marzo]]
 # [[Abril]]
