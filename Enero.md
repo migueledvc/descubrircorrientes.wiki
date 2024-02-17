@@ -19,14 +19,14 @@
 # 19 de Enero
 # 20 de Enero
 
- 1ro. de Enero
+# 1ro. de Enero
 1840: Emite Pedro Ferré su segundo Manifiesto contra Juan Manuel de Rosas, poniendo en pie de guerra a todo el territorio provincial.
 
 1846: Se funda el diario “El Pacificador”, el que reemplaza a “La Revolución”, aparecido en 1845.
 
 1855: Se produce el arribo de las primeras familias de agricultores europeos contratados los que, con pequeños capitales, fundaron, posteriormente, la colonia “San Juan”.
 
-2 de Enero
+# 2 de Enero
 1753: El Gobierno central de Buenos Aires nombra maestre de campo (antigua designación dada a comandantes), al general Nicolás Patrón, con la misión de luchar contra los indios charrúas que, por el Sur, invaden y asolan el territorio que hoy es Corrientes. La lucha debió ser continuada por varias generaciones, ya que duró casi cien años, con algunos períodos de paz. Los aborígenes, al ser finalmente derrotados, se desplazaron -en los dominios de Corrientes-, al Sur de Saladas y San Roque.
 
 1888: Se establece, por Ley provincial, la instalación de oficinas del Registro de la Propiedad, Hipotecas, Embargos e Inhibiciones, en todas las poblaciones cabeza de circunscripciones.
