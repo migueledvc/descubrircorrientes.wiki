@@ -1,5 +1,24 @@
-Enero
-Category: Enero
+# 1ro. de Enero
+# 2 de Enero
+# 3 de Enero
+# 4 de Enero
+# 5 de Enero
+# 6 de Enero
+# 7 de Enero
+# 8 de Enero
+# 9 de Enero
+# 10 de Enero
+# 11 de Enero
+# 12 de Enero
+# 13 de Enero
+# 14 de Enero
+# 15 de Enero
+# 16 de Enero
+# 17 de Enero
+# 18 de Enero
+# 19 de Enero
+# 20 de Enero
+
  1ro. de Enero
 1840: Emite Pedro Ferré su segundo Manifiesto contra Juan Manuel de Rosas, poniendo en pie de guerra a todo el territorio provincial.
 
