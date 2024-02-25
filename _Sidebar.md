@@ -1,3 +1,0 @@
-# [[Efemerides]]
-# [[Febrero]]
-# [[Marzo]]
